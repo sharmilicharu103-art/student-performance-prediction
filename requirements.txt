@@ -1,6 +1,6 @@
 streamlit
 pandas
 numpy
-matplotlib==3.10.8
+matplotlib
 scikit-learn
 joblib
